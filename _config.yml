@@ -1,3 +1,7 @@
-theme: jekyll-theme-minimal
-name: Guang Yi's GitHub
+title: "House Prices & Renovations"
+description: "GA Project 3: regression and classification with the Ames housing data."
 author: Guang Yi Chua
+lang: en-GB
+repo_url: https://github.com/guangyic/project3
+plugins:
+  - jekyll-seo-tag
